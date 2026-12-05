@@ -1,0 +1,2 @@
+[functions.lookup-feedback]
+verify_jwt = false
